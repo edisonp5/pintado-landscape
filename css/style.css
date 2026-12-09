@@ -1,11 +1,8 @@
-/* ===== Pintado Landscape Construction - custom styles (on top of Bootstrap) ===== */
-
 :root {
   --green: #2e7d32;
   --green-dark: #1b5e20;
 }
 
-/* Custom green background used by the navbar and footer */
 .bg-green {
   background-color: var(--green-dark);
 }
@@ -15,7 +12,6 @@
   border-bottom: 2px solid #fff;
 }
 
-/* Home page hero banner */
 .hero {
   min-height: 75vh;
   background-color: var(--green);
@@ -28,20 +24,18 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.45); /* darkens photo so text is readable */
+  background: rgba(0, 0, 0, 0.45);
 }
 
 .hero .container {
   position: relative;
 }
 
-/* Smaller banner at the top of inner pages */
 .page-header {
   background: linear-gradient(135deg, var(--green-dark), var(--green));
   padding: 60px 0;
 }
 
-/* Images: gray background shows until your photo is added */
 img {
   background-color: #dfe6df;
 }
@@ -63,7 +57,6 @@ img {
   transform: scale(1.04);
 }
 
-/* Service cards lift on hover */
 .service-card {
   transition: transform 0.3s, box-shadow 0.3s;
 }
@@ -73,7 +66,6 @@ img {
   box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
 }
 
-/* Back to top button (shown/hidden with jQuery) */
 #backToTop {
   position: fixed;
   bottom: 20px;

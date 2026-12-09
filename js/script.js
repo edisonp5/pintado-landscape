@@ -1,8 +1,5 @@
-// ===== Pintado Landscape Construction - jQuery scripts =====
-
 $(document).ready(function () {
 
-  // 1. Highlight the current page in the navbar
   var currentPage = window.location.pathname.split("/").pop() || "index.html";
   $(".navbar-nav .nav-link").each(function () {
     if ($(this).attr("href") === currentPage) {
@@ -10,7 +7,6 @@ $(document).ready(function () {
     }
   });
 
-  // 2. Back-to-top button: fade in after scrolling, smooth scroll up on click
   $(window).scroll(function () {
     if ($(this).scrollTop() > 300) {
       $("#backToTop").fadeIn();
@@ -23,7 +19,6 @@ $(document).ready(function () {
     $("html, body").animate({ scrollTop: 0 }, 500);
   });
 
-  // 3. Gallery filter buttons
   $(".filter-btn").click(function () {
     var filter = $(this).data("filter");
 
@@ -38,14 +33,12 @@ $(document).ready(function () {
     }
   });
 
-  // 4. Gallery lightbox: open clicked photo in a Bootstrap modal
   $(".gallery-img").click(function () {
     $("#modalImage").attr("src", $(this).attr("src")).attr("alt", $(this).attr("alt"));
     $("#modalTitle").text($(this).attr("alt"));
     new bootstrap.Modal(document.getElementById("imageModal")).show();
   });
 
-  // 5. Animated number counters on the About page
   $(".counter").each(function () {
     var $this = $(this);
     $({ count: 0 }).animate({ count: $this.data("target") }, {
@@ -59,7 +52,6 @@ $(document).ready(function () {
     });
   });
 
-  // 6. Contact form validation
   $("#contactForm").submit(function (event) {
     event.preventDefault();
     var isValid = true;
