@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pintado Landscape Construction | Gallery</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-green sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Pintado Landscape Construction</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header text-white text-center">
+    <div class="container">
+      <h1 class="fw-bold">Our Work</h1>
+      <p class="lead mb-0">Recent projects in Westchester County. Click a photo to enlarge.</p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <!-- Filter buttons (handled with jQuery) -->
+    <div class="text-center mb-4" id="filters">
+      <button class="btn btn-success m-1 filter-btn" data-filter="all">All</button>
+      <button class="btn btn-outline-success m-1 filter-btn" data-filter="lawn">Lawns</button>
+      <button class="btn btn-outline-success m-1 filter-btn" data-filter="garden">Gardens</button>
+      <button class="btn btn-outline-success m-1 filter-btn" data-filter="hardscape">Hardscaping</button>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-4 gallery-item" data-category="lawn">
+        <img src="images/project1.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Freshly striped lawn with a commercial mower">
+        <p class="text-center mt-2 mb-0">Lawn Striping</p>
+      </div>
+      <div class="col-sm-6 col-lg-4 gallery-item" data-category="garden">
+        <img src="images/project2.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Garden bed with trimmed boxwoods, arborvitae, and fresh mulch">
+        <p class="text-center mt-2 mb-0">Garden Bed &amp; Shrub Shaping</p>
+      </div>
+      <div class="col-sm-6 col-lg-4 gallery-item" data-category="hardscape">
+        <img src="images/project3.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Paver patio being installed behind a home">
+        <p class="text-center mt-2 mb-0">Paver Patio Installation</p>
+      </div>
+      <div class="col-sm-6 col-lg-4 gallery-item" data-category="lawn">
+        <img src="images/project4.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Large striped lawn on a sunny spring day">
+        <p class="text-center mt-2 mb-0">Spring Lawn Mowing</p>
+      </div>
+      <div class="col-sm-6 col-lg-4 gallery-item" data-category="hardscape">
+        <img src="images/project5.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Curved paver walkway beside a striped backyard lawn">
+        <p class="text-center mt-2 mb-0">Paver Walkway &amp; Backyard Lawn</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Bootstrap modal used as a lightbox -->
+  <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalTitle">Project</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-0">
+          <img src="" id="modalImage" class="img-fluid w-100" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-green text-white text-center py-3">
+    <p class="mb-0">&copy; 2026 Pintado Landscape Construction &middot; (555) 123-4567 &middot; info@pintadolandscape.com</p>
+  </footer>
+
+  <button id="backToTop" class="btn btn-success" aria-label="Back to top">↑</button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
